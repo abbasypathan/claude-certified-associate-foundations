@@ -5,9 +5,26 @@ Context Window : A context window is the maximum amount of information (measured
 Context : Context is the information available to an AI model that helps it understand the current request and generate a relevant response.
 Knowledge cutoff : Knowledge cutoff is the date up to which an AI model's training knowledge is generally available. Information introduced after that date may not be included in its built-in knowledge.
 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Chat, Project & Artifacts :
+
 Chat : A Chat is an individual conversation with Claude where you ask questions, provide instructions, upload files and receive responses.
 Project : A Project is a dedicated workspace where you can organize related chats, provide project-specific instructions and add knowledge files.
 Artifacts : Artifacts are standalone content or interactive outputs Claude creates in a dedicated workspace alongside a conversation.(Example - A calculator)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Memory, Skills & Code Execution : 
+
+Memory : Memory allows Claude to retain relevant information from previous interactions so it can use that information in future conversations.
+
+Skills : Skills are reusable packages of instructions, knowledge and sometimes executable resources that teach Claude how to perform specific tasks consistently.
+java-code-review/
+	SKILL.md — Instructions
+	review-checklist.md — Guidelines
+	scripts/ — Optional scripts
+
+Code Execution : Code Execution allows Claude to run code in an execution environment to perform calculations, process data, analyse files and produce results.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Connectors & Work Data :
+
 
 ======================================================================================================================================================================================================================
