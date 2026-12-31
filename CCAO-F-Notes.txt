@@ -1,0 +1,13 @@
+** Claude Platform Essential **
+
+Token : A token is the smallest unit of text that an AI model processes. It can be a word, part of a word, punctuation mark, or character.
+Context Window : A context window is the maximum amount of information (measured in tokens) that an AI model can process and consider at one time.
+Context : Context is the information available to an AI model that helps it understand the current request and generate a relevant response.
+Knowledge cutoff : Knowledge cutoff is the date up to which an AI model's training knowledge is generally available. Information introduced after that date may not be included in its built-in knowledge.
+
+Chat, Project & Artifacts :
+Chat : A Chat is an individual conversation with Claude where you ask questions, provide instructions, upload files and receive responses.
+Project : A Project is a dedicated workspace where you can organize related chats, provide project-specific instructions and add knowledge files.
+Artifacts : Artifacts are standalone content or interactive outputs Claude creates in a dedicated workspace alongside a conversation.(Example - A calculator)
+
+======================================================================================================================================================================================================================
