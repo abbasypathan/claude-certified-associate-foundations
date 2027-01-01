@@ -32,5 +32,8 @@ Connectors & Where Work Data Live :
 Connectors : Connectors allow Claude to connect with external applications and services to access their data or perform actions.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-
+Delegation : Delegation means you decide which work Claude does and which work you keep.
+Description : Description means you tell Claude what you need, who reads it and in which format.
+Discernment : Discernment means you judge Claude's output before you use it.
+Diligence : Diligence means you stay responsible for the work that you share.
 ======================================================================================================================================================================================================================
