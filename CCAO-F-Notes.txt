@@ -38,7 +38,7 @@ Discernment : Discernment means you judge Claude's output before you use it.
 Diligence : Diligence means you stay responsible for the work that you share.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Create Our Own Artifacts : 
+* Create Our Own Artifacts : 
 
 Prompt :
 Create an interactive Java Interview Preparation Dashboard as a Claude Artifact.
@@ -74,4 +74,78 @@ Technical requirements:
 Generate the actual working Artifact, not just a description or source-code explanation.
 
 Artifact Link : https://claude.ai/artifact/Pvzt4oicChKrtGAdX8RP95
+--------------------------------------------------------------------------------------------
+* From a Messy PDF to a Live Sales Dashboard : PDF is available in the repository
+
+- Upload PDF and use below prompts
+
+Prompt 1: 
+
+Read the attached quarterly report. Pull every monthly revenue figure for
+every region into one clean table. Months as columns, regions as rows. The
+figures are spread between the text and two appendix tables, and the formats
+and region names are not consistent. Normalise them. List anything you could
+not find. Then add up your table and compare your totals to the totals stated
+in the summary section, and tell me whether they match.
+________________
+
+Prompt 2: 
+
+Now run code to calculate month over month growth for each region. Also
+calculate Q1 versus Q2 totals per region and for the company, and each
+region's share of total revenue. Tell me which region is strongest and which
+is weakest. Then project when Asia Pacific would pass Europe if both keep
+their current monthly growth rates. State the assumptions behind the
+projection and where it could be wrong. Show the results as tables.
+________________
+
+Prompt 3: 
+
+Build me an interactive dashboard as an artifact. Call it Sales Pulse.
+Include KPI cards for total revenue, period change, strongest region and
+weakest region. Add a monthly trend chart with one line per region, a bar
+chart of regional totals, and clickable filters to show or hide regions. When
+I switch a region off, recalculate the cards for the regions left on, and
+make the switched off filter clearly dimmed.
+For the period change, compare equal halves only. Take the number of months,
+divide by two and round down, call that N. Compare the first N months against
+the last N months. With 6 months, compare the first 3 against the last 3. With
+3 months, compare month 1 against month 3 and leave the middle month out. Show
+in the card which months each side covers, and say when a month was left out.
+Use the same rule for the strongest and weakest region cards. If there are
+fewer than 2 months, hide the card.
+Add an insight panel in plain business language, with short bullet points.
+Include total revenue, the period change, the strongest and weakest region,
+and each region's share of total revenue.
+Below that, add a panel called "Update with new numbers" where I can paste a
+new period and the whole dashboard redraws. Explain the format in one short
+line above the box: a header row with a label and one month per column, then
+one row per region. Accept commas or tabs between columns, and accept both
+plain numbers like 1150000 and short forms like 1.15M. Add three buttons:
+"Update dashboard", "Try an example" which fills the box with a different set
+of numbers so I can see it working, and "Reset to sample data" which puts the
+original numbers back.
+Build the charts with Recharts, imported as a module. Do not use Chart.js and
+do not rely on any global chart object or a script tag from a CDN. If a
+library is not available, draw the charts as plain SVG instead. Make sure the
+charts render before you show me the dashboard.
+The dashboard must work with any number of months and any set of regions, not
+just this data. Do not hard code the region names or the month names anywhere
+in the logic.
+Use a clean, professional look. Dark header, light body, one colour per region
+used consistently in both charts and in the filters.
+________________
+
+Prompt 4: 
+
+Now go back to the PDF and check your work. For every figure in the table,
+tell me exactly where it came from. Label each one: confirmed twice if it
+appears in two places that agree, direct read if it appears in one place,
+converted if you expanded a shorthand number, and not stated if the document
+does not give it directly. Where the same figure appears in more than one
+place, say whether the two agree. Then tell me where your own check could
+still be wrong.
+________________
+
+Dashboard Link : https://claude.ai/artifact/Jc8APjY9JwqFqjcyfuoZBY
 ======================================================================================================================================================================================================================
