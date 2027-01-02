@@ -36,4 +36,42 @@ Delegation : Delegation means you decide which work Claude does and which work y
 Description : Description means you tell Claude what you need, who reads it and in which format.
 Discernment : Discernment means you judge Claude's output before you use it.
 Diligence : Diligence means you stay responsible for the work that you share.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Create Our Own Artifacts : 
+
+Prompt :
+Create an interactive Java Interview Preparation Dashboard as a Claude Artifact.
+
+Requirements:
+
+1. Create a modern, professional dashboard.
+2. Include these sections:
+   - Core Java
+   - Java 17
+   - Spring Boot
+   - Microservices
+   - REST APIs
+   - Kafka
+   - AWS
+   - SQL and Database
+3. Display interview questions under each topic.
+4. Include multiple-choice quizzes with four options.
+5. Show the correct answer and explanation after submission.
+6. Track completed questions and quiz scores.
+7. Add a progress dashboard showing topic-wise completion.
+8. Allow users to navigate between topics.
+9. Make the interface responsive for desktop and mobile.
+10. Use a clean, modern developer-focused design.
+
+Technical requirements:
+- Build it as a standalone interactive Artifact.
+- Use React where appropriate.
+- Do not require an external API or API key.
+- Use sample questions and local application state.
+- Make all buttons and interactive elements functional.
+
+Generate the actual working Artifact, not just a description or source-code explanation.
+
+Artifact Link : https://claude.ai/artifact/Pvzt4oicChKrtGAdX8RP95
 ======================================================================================================================================================================================================================
